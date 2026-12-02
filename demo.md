@@ -67,13 +67,16 @@ already went wrong.
    "DRAFT - REQUIRES FINANCE REVIEW."
    ```
 
-4. Expected finding: **North America Sales** shows Actual Spend climbing as a
-   share of its budget every quarter (84% → 93% → 98% → 109%), crossing over
-   budget only in Q4 2026 — the "catch the trend before it becomes a failure"
+4. Expected finding: with 40 departments across 4 quarters (160 rows) to
+   review, **North America Sales** shows Actual Spend climbing as a share of
+   its budget every quarter (84% → 93% → 98% → 109%), crossing over budget
+   only in Q4 2026 — the "catch the trend before it becomes a failure"
    moment. **EMEA Sales** shows a one-time spike in Q3 2026 (a single quarter
    well above its normal pattern) but returns to its usual spend in Q4 — a
-   one-time event, not a trend, for contrast. Customer Support, Marketing, and
-   Corporate Finance are all clean across all four quarters.
+   one-time event, not a trend, for contrast. The other 38 departments are
+   clean across all four quarters. Finding these two specific patterns by
+   manually scanning 40 departments would take real time — Copilot surfaces
+   them in one pass.
 5. This is a draft finding, not an automatic budget cut or escalation — a
    Finance Operations lead decides what gets raised with department leadership.
 
